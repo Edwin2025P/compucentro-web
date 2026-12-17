@@ -1,0 +1,17 @@
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración personal de editores
+.vscode/
+.idea/
+
+# Variables de entorno y secretos: nunca se suben al repositorio.
+# Solo se sube la plantilla .env.example, sin valores reales.
+.env
+.env.*
+!.env.example
+
+# Registros
+*.log

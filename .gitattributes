@@ -1,0 +1,16 @@
+# Finales de línea: el repositorio guarda todos los archivos de texto con LF,
+# sin importar el sistema operativo de quien haga el commit. Así se evitan
+# diferencias falsas entre Windows (CRLF) y Linux o el servidor (LF).
+* text=auto eol=lf
+
+# Archivos binarios: Git no intenta compararlos línea por línea ni convertirlos.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.avif  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.woff  binary
+*.woff2 binary
