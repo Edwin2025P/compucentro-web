@@ -7,11 +7,14 @@ Incluye un panel de administración para gestionar el catálogo.
 
 ## Estado
 
-Fase 1: planificación y requisitos (en curso).
+Fase 1 completada: requisitos aprobados (versión 1.0).
+Siguiente: fase 2, diseño y arquitectura.
+
+Lanzamiento previsto: 15 de enero de 2027.
 
 ## Fases del proyecto
 
-1. Planificación y requisitos (actual)
+1. Planificación y requisitos (completada)
 2. Diseño y arquitectura
 3. Desarrollo
 4. Pruebas y calidad

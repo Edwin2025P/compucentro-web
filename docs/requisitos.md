@@ -2,10 +2,10 @@
 
 | Campo   | Valor                    |
 |---------|--------------------------|
-| Versión | 0.2 (borrador)           |
+| Versión | 1.0                      |
 | Fecha   | 17 de diciembre de 2026  |
 | Autor   | Wilson Hernández         |
-| Estado  | En revisión              |
+| Estado  | Aprobado (línea base)    |
 
 ## 1. Propósito de este documento
 
@@ -149,6 +149,7 @@ Prioridad según el método MoSCoW: **Debe** (sin esto no se lanza),
 - Presupuesto: el dominio está confirmado. El alojamiento será gratuito si
   alcanza; uno de pago solo después de evaluar opciones.
 - El contenido (fotos y textos) lo produce el negocio.
+- Fecha objetivo de lanzamiento: 15 de enero de 2027.
 
 ## 9. Supuestos y dependencias
 
@@ -171,16 +172,27 @@ Prioridad según el método MoSCoW: **Debe** (sin esto no se lanza),
 | El panel de administración aumenta la complejidad y el costo  | Más trabajo y posible pago mensual   | En la fase 2, evaluar opciones que lo cubran sin costo           |
 | Acceso no autorizado al panel                                 | Alteración del catálogo              | Cumplir RNF-05 y revisar la seguridad antes de publicar          |
 | El alcance crece sin control ("ya que estamos, agreguemos...") | El proyecto no se termina            | Todo cambio pasa por este documento; lo nuevo va a otra versión  |
+| La fecha objetivo es ajustada: unas cuatro semanas, con las fiestas de fin de año de por medio | Retraso o lanzamiento con menos calidad | Al cerrar la fase 2 se estima el trabajo y se confirma o ajusta la fecha; si no alcanza, se lanza con los requisitos "Debe" |
 
 ## 11. Preguntas abiertas
 
-- [ ] Nombre de dominio: `compucentrochivarreto.com` u otro más corto.
-- [ ] Número de WhatsApp del sitio y si es WhatsApp Business.
-- [ ] Horario de atención.
-- [ ] Categorías definitivas de servicios y productos.
-- [ ] Metas para las métricas de éxito.
-- [ ] Fecha objetivo de lanzamiento.
-- [ ] Quién traduciría y revisaría los textos en k'iche'.
+Resueltas:
+
+- [x] Número de WhatsApp: definido por el dueño. Se agrega como contenido
+  durante el desarrollo.
+- [x] Horario de atención: definido por el dueño. Se agrega como contenido
+  durante el desarrollo.
+- [x] Fecha objetivo de lanzamiento: 15 de enero de 2027, por confirmar al
+  cerrar la fase 2.
+
+Pendientes, cada una con la fase en que se resuelve:
+
+| Pregunta                                                   | Se resuelve en                         |
+|------------------------------------------------------------|----------------------------------------|
+| Categorías definitivas de servicios y productos            | Fase 2, arquitectura de información    |
+| Nombre de dominio (`compucentrochivarreto.com` u otro más corto) | Fase 2, junto con el alojamiento  |
+| Metas para las métricas de éxito                           | Antes del lanzamiento                  |
+| Quién traduciría y revisaría los textos en k'iche'         | Al decidir si RF-11 entra en la versión 1 |
 
 ## 12. Glosario
 
@@ -198,3 +210,4 @@ Prioridad según el método MoSCoW: **Debe** (sin esto no se lanza),
 |---------|------------|-----------------------------------------------------|
 | 0.1     | 2026-12-10 | Borrador inicial a partir de la entrevista con el dueño. |
 | 0.2     | 2026-12-17 | Revisión del dueño: gamers pasan a prioridad media; visitas por mitades entre computadora y celular (cambia RNF-02 y RNF-09); el Carnet Digital se muestra con su demostración de datos ficticios. |
+| 1.0     | 2026-12-17 | Aprobado por el dueño como línea base. Se fija la fecha objetivo y cada pregunta pendiente queda asignada a una fase. |
